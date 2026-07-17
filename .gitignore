@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.cache/
+.DS_Store
+
+# 仓库外的真实资料、分析结果和发布文件
+catalog/
+results/
+publish/
+test_html/
+
+*.db
+*.sqlite
+*.parquet
