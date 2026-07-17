@@ -1,0 +1,102 @@
+schema_version: 1
+
+# 产品身份信息
+identity:
+  listing_id: "LISTING_ID"
+  folder_id: "YYYYMMDD-LISTING_ID"
+  first_captured_date: "YYYY-MM-DD"
+  last_checked_date: "YYYY-MM-DD"
+  source_url: "https://www.etsy.com/listing/LISTING_ID/"
+
+# 产品标题
+title:
+  original: ""
+  zh: ""
+  en: ""
+
+# 产品分类
+category:
+  code: ""
+  zh: ""
+  en: ""
+
+# 产品类型与状态
+product_type:
+  code: "physical"
+  zh: "实体产品"
+  en: "Physical product"
+status:
+  code: "active"
+  zh: "在售"
+  en: "Active"
+
+# 页面顶层价格；无规格时记录实际价格，有规格时可记录显示价格或范围
+price:
+  currency: "USD"
+  current: null
+  original: null
+  discount_percent: null
+  min: null
+  max: null
+  note_zh: ""
+  note_en: ""
+
+# 产品属性
+attributes:
+  customizable: null
+  personalized: null
+  handmade: null
+  digital_download: null
+
+# 标签与材料
+tags: []
+materials: []
+
+# 规格定义；没有规格时保持 []
+variation_options: []
+# 示例结构见 docs/development-spec.md 的“多规格、价格与规格图片”章节
+
+# 规格组合与对应价格；没有规格时保持 []
+offerings: []
+# 示例结构见 docs/development-spec.md 的“多规格、价格与规格图片”章节
+
+# 店铺信息
+shop:
+  name: ""
+  url: ""
+  country_code: ""
+  country_zh: ""
+  country_en: ""
+  total_sales: null
+  review_count: null
+  average_rating: null
+
+# 当前产品页面指标
+listing_metrics:
+  favorers: null
+  review_count: null
+  average_rating: null
+
+# 配送信息
+shipping:
+  ships_from_original: ""
+  ships_from_zh: ""
+  ships_from_en: ""
+  deliver_to_original: ""
+  estimated_delivery_original: ""
+  free_shipping: null
+  shipping_price:
+    currency: "USD"
+    amount: null
+  processing_time_original: ""
+
+# 退货与换货信息
+returns:
+  accepted: null
+  exchanges_accepted: null
+  return_window_days: null
+  policy_original: ""
+
+# 媒体信息：只记录图片，不保存视频
+media:
+  product_image_count: null
