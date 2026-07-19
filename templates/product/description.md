@@ -1,7 +1,8 @@
 ---
-schema_version: 1
+schema_version: 2
 listing_id: "LISTING_ID"
-captured_at: "YYYY-MM-DD"
+captured_at: "YYYY-MM-DD HH:MM:SS"
+timezone: "Asia/Kuala_Lumpur"
 source_url: "https://www.etsy.com/listing/LISTING_ID/"
 deliver_to: ""
 ---

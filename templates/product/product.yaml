@@ -1,4 +1,13 @@
-schema_version: 1
+schema_version: 4
+
+# 资料采集与 AI 录入状态
+capture:
+  method: "screenshot_ai"
+  source_screenshots: []
+  manual_variations_received: false
+  ai_extraction_status: "pending"
+  ai_processed_at: null
+  uncertain_fields: []
 
 # 产品身份信息
 identity:
@@ -6,6 +15,8 @@ identity:
   folder_id: "YYYYMMDD-LISTING_ID"
   first_captured_date: "YYYY-MM-DD"
   last_checked_date: "YYYY-MM-DD"
+  captured_at: "YYYY-MM-DD HH:MM:SS"
+  timezone: "Asia/Kuala_Lumpur"
   source_url: "https://www.etsy.com/listing/LISTING_ID/"
 
 # 产品标题
@@ -16,23 +27,24 @@ title:
 
 # 产品分类
 category:
-  code: ""
+  breadcrumb_original: []
+  leaf_original: ""
   zh: ""
   en: ""
 
 # 产品类型与状态
 product_type:
-  code: "physical"
-  zh: "实体产品"
-  en: "Physical product"
+  code: null
+  zh: ""
+  en: ""
 status:
-  code: "active"
-  zh: "在售"
-  en: "Active"
+  code: null
+  zh: ""
+  en: ""
 
 # 页面顶层价格；无规格时记录实际价格，有规格时可记录显示价格或范围
 price:
-  currency: "USD"
+  currency: ""
   current: null
   original: null
   discount_percent: null
@@ -41,11 +53,20 @@ price:
   note_zh: ""
   note_en: ""
 
+# 页面促销和动态展示信息；只记录采集时实际看到的内容
+promotion:
+  active: null
+  text_original: ""
+  ends_at_original: ""
+  carts_text_original: ""
+  badges_original: []
+
 # 产品属性
 attributes:
   customizable: null
   personalized: null
   handmade: null
+  made_to_order: null
   digital_download: null
 
 # 标签与材料
@@ -64,18 +85,33 @@ offerings: []
 shop:
   name: ""
   url: ""
-  country_code: ""
-  country_zh: ""
-  country_en: ""
+  country_original: ""
   total_sales: null
+  total_sales_original: ""
+  total_sales_source: ""
   review_count: null
+  review_count_original: ""
   average_rating: null
+  years_on_etsy_original: ""
+  star_seller: null
+  response_time_original: ""
+  member_count: null
+  captured_at: "YYYY-MM-DD HH:MM:SS"
 
 # 当前产品页面指标
 listing_metrics:
   favorers: null
-  review_count: null
+
+# 当前产品的评论汇总；店铺全部评论不得写入这里
+review_summary:
   average_rating: null
+  total_review_count: null
+  item_quality_rating: null
+  shipping_rating: null
+  customer_service_rating: null
+  buyers_recommend_percent: null
+  etsy_ai_summary_original: []
+  topic_counts: []
 
 # 配送信息
 shipping:
@@ -86,7 +122,7 @@ shipping:
   estimated_delivery_original: ""
   free_shipping: null
   shipping_price:
-    currency: "USD"
+    currency: ""
     amount: null
   processing_time_original: ""
 
